@@ -1,5 +1,9 @@
 import { useEffect,  useState } from 'react'
 import Navbar from './components/Navbar'
+import HeroSection from './components/HeroSection'
+import AboutSection from './components/AboutSection'
+import StatsSection from './components/StatsSection'
+
 
 export default function App() {
   const [portfolio, setPortfolio] = useState(null)
@@ -58,18 +62,17 @@ export default function App() {
         )}
 
         {!loading && !error && portfolio && (
-          <section className="container py-5">
-            <div className="p-4 bg-light rounded border">
-              <h2 className="h4 mb-2">
-                {portfolio.hero?.title}
-              </h2>
-              <p className="text-muted mb-0">
-                Loaded {portfolio.services?.length ?? 0} services,{' '}
-                {portfolio.departments?.length ?? 0} departments, and{' '}
-                {portfolio.doctors?.length ?? 0} doctors from MySQL
-              </p>
-            </div>
-          </section>
+          <>
+            <HeroSection 
+              hero={portfolio.hero}
+              features={portfolio.hero_features}
+            />
+            <AboutSection
+              about={portfolio.about}
+              features={portfolio.about_features}
+            />
+            <StatsSection stats={portfolio.stats} />
+          </>
         )}
       </main>
     </>

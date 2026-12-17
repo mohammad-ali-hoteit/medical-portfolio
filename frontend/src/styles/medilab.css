@@ -96,6 +96,239 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1;
 }
 
+.medilab-hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 76px);
+  padding: 80px 0;
+  background-color: var(--soft-bg-color);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.medilab-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.55);
+  z-index: 1;
+}
+
+.medilab-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.medilab-hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--heading-color);
+}
+
+.medilab-hero-subtitle {
+  font-size: 22px;
+  color: var(--default-color);
+}
+
+.medilab-why-box {
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+  padding: 32px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.medilab-why-box h3 {
+  color: var(--contrast-color);
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.medilab-why-box p {
+  font-size: 15px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.medilab-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--contrast-color);
+  padding: 8px 26px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: default;
+}
+
+.medilab-icon-box {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 32px 24px;
+  text-align: center;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.medilab-icon-box i {
+  font-size: 36px;
+  color: var(--accent-color);
+  display: inline-block;
+  margin-bottom: 18px;
+}
+
+.medilab-icon-box h4 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.medilab-icon-box p {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* Shared Section Spacing */
+.medilab-section {
+  padding: 64px 0;
+}
+
+/* About Section */
+.medilab-about-media img {
+  width: 100%;
+  object-fit: cover;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+}
+
+.medilab-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 0 0 12px rgba(25, 119, 204, 0.25);
+  pointer-events: none;
+}
+
+.medilab-about-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.medilab-about-desc {
+  color: var(--default-color);
+  margin-bottom: 28px;
+  line-height: 1.65;
+}
+
+.medilab-about-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.medilab-about-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.medilab-about-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background-color: var(--soft-bg-color);
+  color: var(--accent-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.medilab-about-item h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.medilab-about-item p {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 0;
+  line-height: 1.55;
+}
+
+/* Stats Section */
+.medilab-stats {
+  background-color: var(--soft-bg-color);
+  padding-top: 84px;
+}
+
+.medilab-stat-card {
+  position: relative;
+  background-color: var(--surface-color);
+  padding: 44px 24px 28px;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.medilab-stat-icon {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+  border: 4px solid var(--background-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.medilab-stat-value {
+  display: block;
+  font-family: var(--heading-font);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--heading-color);
+  line-height: 1.2;
+}
+
+.medilab-stat-label {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: #6c757d;
+}
 
 @media (max-width: 1199px) {
   .medilab-nav {
@@ -123,5 +356,19 @@ h1, h2, h3, h4, h5, h6 {
   .medilab-cta-btn {
     padding: 6px 14px;
     font-size: 13px;
+  }
+}
+
+@media (max-width: 767px) {
+  .medilab-hero {
+    padding: 48px 0;
+  }
+
+  .medilab-hero-title {
+    font-size: 32px;
+  }
+
+  .medilab-hero-subtitle {
+    font-size: 18px;
   }
 }
