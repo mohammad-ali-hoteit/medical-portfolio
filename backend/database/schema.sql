@@ -126,30 +126,30 @@ INSERT INTO hero_section (id, title, subtitle, why_title, why_description, why_c
     (
         1,
         'WELCOME TO MEDILAB',
-        'We are team of talented designers making websites with Bootstrap',
+        'Trusted, patient-centered healthcare delivered by experienced specialists using modern medical technology.',
         'Why Choose Medilab?',
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit Asperiores dolores sed et. Tenetur quia eos. Autem tempore quibusdam vel necessitatibus optio ad corporis.',
+        'At Medilab, we combine board-certified physicians, advanced diagnostic laboratories, and compassionate care under one roof. From preventive checkups to specialized treatment plans, our medical team is dedicated to delivering accurate diagnoses and comfortable recovery for every patient and family.',
         'Learn More',
         'assets/images/hero-bg.jpg'
     );
 
 INSERT INTO hero_features (icon_key, title, description, display_order, is_active) VALUES
-    ('clipboard', 'Corporis voluptates officia eiusmod', 'Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip', 1, 1),
-    ('gem', 'Ullamco laboris ladore pan', 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt', 2, 1),
-    ('inbox', 'Labore consequatur incidid dolore', 'Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere', 3, 1);
+    ('clipboard', 'Digital Medical Records', 'Secure, organized access to your lab results, prescriptions, and visit history across every department.', 1, 1),
+    ('gem', 'Modern Diagnostic Care', 'Precision imaging and certified laboratory equipment designed for fast, accurate clinical decisions.', 2, 1),
+    ('inbox', '24/7 Care Coordination', 'Dedicated support for urgent consultations, specialist referrals, and seamless post-visit follow-ups.', 3, 1);
 
 INSERT INTO about_section (id, title, description, image_path) VALUES
     (
         1,
         'About Us',
-        'Dolor iure expedita id fuga asperiores qui sunt consequatur minima. Quidem voluptas deleniti. Sit quia molestiae quia quas qui magnam itaque veritatis dolores. Corrupti totam ut eius incidunt reiciendis veritatis asperiores placeat.',
+        'Medilab is a multidisciplinary medical center committed to accessible, evidence-based healthcare. Our physicians, nurses, and laboratory specialists collaborate closely to provide accurate diagnostics, clear communication, and personalized treatment in a calm, modern environment.',
         'assets/images/about.jpg'
     );
 
 INSERT INTO about_features (icon_key, title, description, display_order, is_active) VALUES
-    ('vial', 'Ullamco laboris nisi ut aliquip consequat', 'Magni facilis facilis repellendus cum excepturi quaerat praesentium libre trade', 1, 1),
-    ('pump-medical', 'Magnam soluta odio exercitationem reprehenderi', 'Quo totam dolorum at pariatur aut distinctio dolorum laudantium illo direna pasata redi', 2, 1),
-    ('heart-pulse', 'Voluptatem et qui exercitationem', 'Et velit et eos maiores est tempora et quos dolorem autem tempora incidunt maxime veniam', 3, 1);
+    ('vial', 'Certified Clinical Laboratories', 'In-house blood work, pathology, and screening panels processed under strict quality standards with rapid turnaround.', 1, 1),
+    ('pump-medical', 'Personalized Treatment Plans', 'Evidence-based therapies and medication management tailored to each individual medical history and recovery goal.', 2, 1),
+    ('heart-pulse', 'Preventive & Emergency Care', 'Comprehensive routine checkups alongside coordinated specialist care whenever urgent medical needs arise.', 3, 1);
 
 INSERT INTO stats (icon_key, stat_value, label, display_order, is_active) VALUES
     ('user-doctor', 85, 'Doctors', 1, 1),
@@ -158,16 +158,16 @@ INSERT INTO stats (icon_key, stat_value, label, display_order, is_active) VALUES
     ('award', 150, 'Awards', 4, 1);
 
 INSERT INTO section_headers (section_key, title, subtitle) VALUES
-    ('services', 'Services', 'Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit'),
-    ('appointment', 'Appointment', 'Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit');
+    ('services', 'Services', 'Comprehensive medical specialties and diagnostic services designed around patient safety and comfort.'),
+    ('appointment', 'Appointment', 'Schedule your consultation online by choosing your preferred date, department, and specialist.');
 
 INSERT INTO services (icon_key, title, description, display_order, is_active) VALUES
-    ('heart-pulse', 'Nesciunt Mete', 'Provident nihil minus qui consequatur non omnis maiores. Eos accusantium minus dolores iure perferendis tempore et consequatur.', 1, 1),
-    ('pills', 'Eosle Commodi', 'Ut autem aut autem non a. Sint sint sit facilis nam iusto sint. Libero corrupti neque eum hic non ut nesciunt dolorem.', 2, 1),
-    ('hospital-user', 'Ledo Markt', 'Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.', 3, 1),
-    ('dna', 'Asperiores Commodit', 'Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident adipisci neque.', 4, 1),
-    ('wheelchair', 'Velit Doloremque', 'Cumque et suscipit saepe. Est maiores autem enim facilis ut aut ipsam corporis aut. Sed animi at autem alias eius labore.', 5, 1),
-    ('notes-medical', 'Dolori Architecto', 'Hic molestias ea quibusdam eos. Fugiat enim doloremque aut neque non et debitis iure. Corrupti recusandae ducimus enim.', 6, 1);
+    ('heart-pulse', 'Cardiology & Heart Care', 'Preventive heart screenings, ECG monitoring, and specialized treatment for cardiovascular conditions.', 1, 1),
+    ('pills', 'Clinical Pharmacy', 'Safe medication dispensing, dosage counseling, and interaction reviews coordinated directly with your physician.', 2, 1),
+    ('hospital-user', 'Outpatient Consultations', 'Convenient appointments across internal medicine and specialty clinics with coordinated care teams.', 3, 1),
+    ('dna', 'Diagnostic Laboratory', 'Accurate blood chemistry, microbiology, and preventive screening panels with fast digital reporting.', 4, 1),
+    ('wheelchair', 'Physical Rehabilitation', 'Guided physiotherapy and post-surgery recovery programs designed to restore strength, balance, and mobility.', 5, 1),
+    ('notes-medical', 'Preventive Health Checkups', 'Annual physical exams, chronic condition monitoring, and wellness evaluations for patients of all ages.', 6, 1);
 
 INSERT INTO departments (id, name, display_order, is_active) VALUES
     (1, 'Cardiology', 1, 1),
@@ -177,9 +177,9 @@ INSERT INTO departments (id, name, display_order, is_active) VALUES
     (5, 'Eye Care', 5, 1);
 
 INSERT INTO doctors (department_id, name, display_order, is_active) VALUES
-    (1, 'Dr. Walter White', 1, 1),
+    (1, 'Dr. David Miller', 1, 1),
     (1, 'Dr. Nadia Mansour', 2, 1),
-    (2, 'Dr. Sarah Jhonson', 1, 1),
+    (2, 'Dr. Sarah Johnson', 1, 1),
     (2, 'Dr. Rami Khoury', 2, 1),
     (3, 'Dr. William Anderson', 1, 1),
     (3, 'Dr. Maya Haddad', 2, 1),

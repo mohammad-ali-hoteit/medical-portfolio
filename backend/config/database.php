@@ -20,6 +20,13 @@ try {
     $pdo = new PDO($dsn, $dbUser, $dbPass, $options);
 } catch (PDOException $e) {
     error_log('Database connection failed: ' . $e->getMessage());
-    http_response_code(500);
-    exit('Database connection failed. Please make sure MySQL is running.');
+    if (!headers_sent()) {
+        http_response_code(500);
+        header('Content-Type: application/json; charset=utf-8');
+    }
+    echo json_encode([
+        'success' => false,
+        'message' => 'Database connection failed. Please make sure MySQL is running.',
+    ], JSON_UNESCAPED_UNICODE);
+    exit;
 }
