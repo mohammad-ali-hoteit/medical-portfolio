@@ -3,6 +3,9 @@ import Navbar from './components/Navbar'
 import HeroSection from './components/HeroSection'
 import AboutSection from './components/AboutSection'
 import StatsSection from './components/StatsSection'
+import ServicesSection from './components/ServicesSection'
+import ScrollTopButton from './components/ScrollTopButton'
+import AppointmentSection from './components/AppointmentSection'
 
 
 export default function App() {
@@ -67,14 +70,29 @@ export default function App() {
               hero={portfolio.hero}
               features={portfolio.hero_features}
             />
+
             <AboutSection
               about={portfolio.about}
               features={portfolio.about_features}
             />
+
             <StatsSection stats={portfolio.stats} />
+
+            <ServicesSection 
+              header={portfolio.section_headers?.services}
+              services={portfolio.services}
+            />
+
+            <AppointmentSection 
+              header={portfolio.section_headers?.appointment}
+              departments={portfolio.departments}
+              doctors={portfolio.doctors}
+            />
           </>
         )}
       </main>
+
+      <ScrollTopButton />
     </>
   )
 }

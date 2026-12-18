@@ -330,6 +330,156 @@ h1, h2, h3, h4, h5, h6 {
   color: #6c757d;
 }
 
+/* Shared Section Title */
+.medilab-section-title {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.medilab-section-title h2 {
+  position: relative;
+  font-size: 32px;
+  font-weight: 700;
+  padding-bottom: 18px;
+  margin-bottom: 16px;
+}
+
+/* Thin gray baseline + short centered Medilab blue accent bar */
+.medilab-section-title h2::before {
+  content: '';
+  position: absolute;
+  bottom: 1px;
+  left: calc(50% - 60px);
+  width: 120px;
+  height: 1px;
+  background: #dee2e6;
+}
+
+.medilab-section-title h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - 20px);
+  width: 40px;
+  height: 3px;
+  background: var(--accent-color);
+}
+
+.medilab-section-title p {
+  color: var(--default-color);
+  margin-bottom: 0;
+}
+
+/* Services Section */
+.medilab-service-card {
+  height: 100%;
+  text-align: center;
+  border: 1px solid #d5e1ed;
+  padding: 56px 24px;
+  border-radius: 6px;
+  background: var(--surface-color);
+  transition: all 0.3s ease;
+}
+
+.medilab-service-icon {
+  margin: 0 auto 24px;
+  width: 64px;
+  height: 64px;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  /* Signature Medilab offset backdrop square behind icon */
+  box-shadow: -8px -8px 0 var(--soft-bg-color);
+  transition: all 0.3s ease;
+}
+
+.medilab-service-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  transition: color 0.3s ease;
+}
+
+.medilab-service-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 0;
+  transition: color 0.3s ease;
+}
+
+.medilab-service-card:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.medilab-service-card:hover .medilab-service-icon {
+  background: var(--contrast-color);
+  color: var(--accent-color);
+  box-shadow: -8px -8px 0 rgba(255, 255, 255, 0.25);
+}
+
+.medilab-service-card:hover h3,
+.medilab-service-card:hover p {
+  color: var(--contrast-color);
+}
+
+/* Floating Scroll-to-Top Button */
+.medilab-scroll-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 999;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 4px;
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease, background-color 0.2s ease;
+}
+
+.medilab-scroll-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.medilab-scroll-top:hover {
+  background-color: #1565ad;
+}
+
+.medilab-appointment {
+  background-color: var(--soft-bg-color);
+}
+
+.medilab-appointment-form .form-control,
+.medilab-appointment-form .form-select {
+  font-size: 14px;
+  border-radius: 4px;
+  border-color: #ced4da;
+  padding: 10px 14px;
+  box-shadow: none;
+}
+
+.medilab-appointment-form .form-control:focus,
+.medilab-appointment-form .form-select:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 0.2rem rgba(25, 119, 204, 0.15);
+}
+
+.medilab-appointment-form textarea.form-control {
+  resize: vertical;
+}
+
 @media (max-width: 1199px) {
   .medilab-nav {
     display: none;
